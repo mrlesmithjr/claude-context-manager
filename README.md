@@ -1,3 +1,5 @@
+> **This repository is archived and no longer maintained.** I no longer use it. There will be no further fixes.
+
 # claude-context-manager
 
 A Claude Code plugin that automatically captures every tool interaction in SQLite, scores and tags observations by importance, exports high-value context to Claude Code's auto-memory, and provides keyword, semantic, and tag-based search across your session history.
